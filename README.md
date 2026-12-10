@@ -14,7 +14,7 @@
 [final evaluation](eval/final_report.md) · [load and failure test](eval/load_report.md) · [cost estimate](docs/cost_estimate.md) ·
 [time saved](docs/time_saved.md) · [error log](eval/error_log.md)
 
-## What this is about (in plain words)
+## What this is about 
 
 ### The background
 Selat Bestari Logistics Sdn Bhd (a made-up company in this project) moves containers in and out of Port Klang and handles the customs paperwork for its customers.
