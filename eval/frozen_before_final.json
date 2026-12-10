@@ -1,0 +1,20 @@
+{
+ "frozen_at": "2026-12-10T11:09:59",
+ "note": "state of code, prompts and test files BEFORE the final evaluation run",
+ "sha256_16": {
+  "eval/cases_test.jsonl": "a52529ab17c52832",
+  "eval/rag_questions.jsonl": "610b2b9576560693",
+  "backend/app/engine/__init__.py": "e3b0c44298fc1c14",
+  "backend/app/engine/dd.py": "cd139a0b09b0d986",
+  "backend/app/engine/engine.py": "e030650995988631",
+  "backend/app/engine/mismatch.py": "0d03b82c1f316324",
+  "backend/app/engine/signals.py": "d741296a0a614523",
+  "backend/app/rag/__init__.py": "e3b0c44298fc1c14",
+  "backend/app/rag/chunking.py": "3d232f7177c6e51f",
+  "backend/app/rag/search.py": "caba8e1effda46c1",
+  "prompts/draft_reply_v1.md": "5f7accca4da9ece1",
+  "prompts/draft_reply_v2.md": "c4d12d450bfc3e15",
+  "prompts/staff_chat_v1.md": "8f56d3d05f8a3aa1",
+  "prompts/understand_v1.md": "bfe42033be968a45"
+ }
+}

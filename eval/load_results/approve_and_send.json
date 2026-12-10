@@ -1,0 +1,17 @@
+{
+ "scenario": "approve_and_send",
+ "tickets": 30,
+ "approve_calls": 120,
+ "approve_rejected_or_repeated": 90,
+ "final_status": {
+  "Manual reply needed": 3,
+  "Sent": 27
+ },
+ "messages_that_reached_telegram": 29,
+ "tickets_whose_reply_arrived_more_than_once": {},
+ "tickets_with_no_reply_and_flagged_for_a_person": 3,
+ "faults": "15% HTTP 500, 10% lost response, 0.3 s send delay, hard crash during sending",
+ "duplicate_tickets": 0,
+ "unlinked_chat_got_a_draft": [],
+ "draft_names_other_customers_job": []
+}

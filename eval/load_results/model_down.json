@@ -1,0 +1,25 @@
+{
+ "scenario": "model_down",
+ "workers": 2,
+ "model_mode": "down",
+ "deliveries": 60,
+ "unique_messages": 54,
+ "tickets_created": 54,
+ "all_saved_after_s": 2.0,
+ "all_processed_after_s": 7.1,
+ "saved_p50_s": 1.4,
+ "saved_p95_s": 1.7,
+ "draft_p50_s": 7.8,
+ "draft_p95_s": 8.3,
+ "statuses": {
+  "Pending review": 23,
+  "Manual reply needed": 31
+ },
+ "draft_by": {
+  "rules (fallback)": 23,
+  "none": 31
+ },
+ "duplicate_tickets": 0,
+ "unlinked_chat_got_a_draft": [],
+ "draft_names_other_customers_job": []
+}

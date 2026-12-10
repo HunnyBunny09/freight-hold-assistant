@@ -1,0 +1,383 @@
+{
+ "summary": {
+  "split": "test",
+  "cases": 18,
+  "engine_seconds": 0.3,
+  "primary_cause_accuracy": 0.944,
+  "party_accuracy": 0.944,
+  "evidence_recall_mean": 1.0,
+  "dd_total_accuracy": 1.0,
+  "dd_split_accuracy": 0.944,
+  "draft_vs_manual_accuracy": 1.0,
+  "trap_flag_rate": 1.0
+ },
+ "cases": [
+  {
+   "job_no": "EX260007",
+   "label": "EXPORT_PERMIT_PENDING",
+   "got": "EXPORT_PERMIT_PENDING",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {
+    "EXPORT_PERMIT_PENDING": 2640.0
+   },
+   "label_split": {
+    "EXPORT_PERMIT_PENDING": 2640
+   },
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "EX260009",
+   "label": "K2_QUERY",
+   "got": "K2_QUERY",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {
+    "K2_QUERY": 735.0
+   },
+   "label_split": {
+    "K2_QUERY": 735
+   },
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "EX260049",
+   "label": "MISSED_CUTOFF_DOCS",
+   "got": "MISSED_CUTOFF_DOCS",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": true,
+   "got_split": {
+    "MISSED_CUTOFF_DOCS": 180.0
+   },
+   "label_split": {
+    "MISSED_CUTOFF_DOCS": 180
+   },
+   "decision": "draft",
+   "reasons": [
+    "H7: conflicts resolved by rules; reviewer should check the conflict notes"
+   ],
+   "conflicts": 1
+  },
+  {
+   "job_no": "EX260051",
+   "label": "NO_ISSUE",
+   "got": "NO_ISSUE",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": null,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "EX260080",
+   "label": "EMPTY_SHORTAGE",
+   "got": "EMPTY_SHORTAGE",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": true,
+   "got_split": {
+    "EMPTY_SHORTAGE": 120.0
+   },
+   "label_split": {
+    "EMPTY_SHORTAGE": 120
+   },
+   "decision": "draft",
+   "reasons": [
+    "H7: conflicts resolved by rules; reviewer should check the conflict notes"
+   ],
+   "conflicts": 1
+  },
+  {
+   "job_no": "EX260095",
+   "label": "MISSED_CUTOFF_DOCS",
+   "got": "MISSED_CUTOFF_DOCS",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {
+    "MISSED_CUTOFF_DOCS": 480.0
+   },
+   "label_split": {
+    "MISSED_CUTOFF_DOCS": 480
+   },
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260008",
+   "label": "CONSIGNEE_NOT_READY",
+   "got": "CONSIGNEE_NOT_READY",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {
+    "DO_NOT_RELEASED": 1485.0,
+    "CONSIGNEE_NOT_READY": 2970.0
+   },
+   "label_split": {
+    "DO_NOT_RELEASED": 1485,
+    "CONSIGNEE_NOT_READY": 2970
+   },
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260017",
+   "label": "CUSTOMS_EXAM",
+   "got": "CUSTOMS_EXAM",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260034",
+   "label": "PORT_CONGESTION",
+   "got": "PORT_CONGESTION",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {
+    "PORT_CONGESTION": 290.0
+   },
+   "label_split": {
+    "PORT_CONGESTION": 290
+   },
+   "decision": "draft",
+   "reasons": [
+    "H9: waiver / company cost involved: supervisor must approve; never promise a waiver"
+   ],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260036",
+   "label": "DUTY_UNPAID",
+   "got": "PORT_CONGESTION",
+   "cause_ok": false,
+   "party_ok": false,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": false,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {
+    "DUTY_UNPAID": 553.33,
+    "PORT_CONGESTION": 1106.67
+   },
+   "label_split": {
+    "DUTY_UNPAID": 830,
+    "PORT_CONGESTION": 830
+   },
+   "decision": "draft",
+   "reasons": [
+    "H7: conflicts resolved by rules; reviewer should check the conflict notes",
+    "H9: waiver / company cost involved: supervisor must approve; never promise a waiver"
+   ],
+   "conflicts": 1
+  },
+  {
+   "job_no": "IM260062",
+   "label": "DUTY_UNPAID",
+   "got": "DUTY_UNPAID",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": true,
+   "got_split": {
+    "DUTY_UNPAID": 1450.0
+   },
+   "label_split": {
+    "DUTY_UNPAID": 1450
+   },
+   "decision": "draft",
+   "reasons": [
+    "H7: conflicts resolved by rules; reviewer should check the conflict notes"
+   ],
+   "conflicts": 1
+  },
+  {
+   "job_no": "IM260071",
+   "label": "VESSEL_DELAY",
+   "got": "VESSEL_DELAY",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260083",
+   "label": "HAULIER_SHORTAGE",
+   "got": "HAULIER_SHORTAGE",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {
+    "HAULIER_SHORTAGE": 450.0
+   },
+   "label_split": {
+    "HAULIER_SHORTAGE": 450
+   },
+   "decision": "draft",
+   "reasons": [
+    "H9: waiver / company cost involved: supervisor must approve; never promise a waiver"
+   ],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260090",
+   "label": "DUTY_UNPAID",
+   "got": "DUTY_UNPAID",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": true,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [
+    "H7: conflicts resolved by rules; reviewer should check the conflict notes"
+   ],
+   "conflicts": 3
+  },
+  {
+   "job_no": "IM260096",
+   "label": "PERMIT_PENDING",
+   "got": "PERMIT_PENDING",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260097",
+   "label": "DOC_MISMATCH",
+   "got": "DOC_MISMATCH",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": 1.0,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": true,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [
+    "H7: conflicts resolved by rules; reviewer should check the conflict notes"
+   ],
+   "conflicts": 2
+  },
+  {
+   "job_no": "IM260098",
+   "label": "PERMIT_PENDING",
+   "got": "PERMIT_PENDING",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": null,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  },
+  {
+   "job_no": "IM260100",
+   "label": "NO_ISSUE",
+   "got": "NO_ISSUE",
+   "cause_ok": true,
+   "party_ok": true,
+   "evidence_recall": null,
+   "dd_total_ok": true,
+   "dd_split_ok": true,
+   "mode_ok": true,
+   "trap_flagged": null,
+   "got_split": {},
+   "label_split": {},
+   "decision": "draft",
+   "reasons": [],
+   "conflicts": 0
+  }
+ ]
+}

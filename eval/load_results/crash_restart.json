@@ -1,0 +1,13 @@
+{
+ "scenario": "crash_restart",
+ "messages": 30,
+ "tickets": 30,
+ "processed_before_crash": 6,
+ "stuck_in_processing_at_crash": 2,
+ "all_processed_after_restart_s": 41.2,
+ "lost_messages": 0,
+ "stale_limit_used_min": 0.05,
+ "duplicate_tickets": 0,
+ "unlinked_chat_got_a_draft": [],
+ "draft_names_other_customers_job": []
+}

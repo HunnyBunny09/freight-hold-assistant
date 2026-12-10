@@ -1,0 +1,20 @@
+{"id": "R01", "split": "dev", "lang": "en", "q": "What documents do we need from the customer when an import permit is still pending?", "expect": [["SOP-IMP-04", "4"]]}
+{"id": "R02", "split": "dev", "lang": "ms", "q": "Apa dokumen perlu kalau kastam tanya pasal HS code?", "expect": [["SOP-IMP-01", "4"]]}
+{"id": "R03", "split": "dev", "lang": "en", "q": "Who pays the demurrage when customs examines the container?", "expect": [["SOP-IMP-03", "5"], ["POL-01", "3"]]}
+{"id": "R04", "split": "dev", "lang": "en", "q": "On which day should a pending import permit be escalated to the supervisor?", "expect": [["SOP-IMP-04", "7"]], "trap": "superseded v2 says day 7, current v3 says day 3"}
+{"id": "R05", "split": "dev", "lang": "en", "q": "How many free days does Meridian Line give for imports?", "expect": [["TAR-01", "2"]], "trap": "superseded 2025 tariff says 6, 2026 says 7"}
+{"id": "R06", "split": "dev", "lang": "en", "q": "Can I promise the customer that the D&D will be waived?", "expect": [["POL-01", "4"], ["POL-02", "3"]]}
+{"id": "R07", "split": "dev", "lang": "mixed", "q": "Customer belum bayar duty, boleh kita advance dulu?", "expect": [["SOP-IMP-05", "3"]]}
+{"id": "R08", "split": "dev", "lang": "en", "q": "The shipping line will not release the D/O because the shipper did not pay freight. What do we do?", "expect": [["SOP-IMP-06", "3"]]}
+{"id": "R09", "split": "dev", "lang": "en", "q": "How do I book an air freight shipment to Japan?", "expect": "no_match"}
+{"id": "R10", "split": "dev", "lang": "en", "q": "How was an empty container shortage handled before?", "expect_case_cause": "empty"}
+{"id": "R11", "split": "test", "lang": "ms", "q": "Berat dalam B/L lain dengan packing list, adakah ini dikira mismatch?", "expect": [["SOP-IMP-07", "2"]]}
+{"id": "R12", "split": "test", "lang": "en", "q": "The vessel arrived late. Will the customer have to pay demurrage for the delay?", "expect": [["SOP-IMP-08", "6"], ["SOP-IMP-08", "3"]]}
+{"id": "R13", "split": "test", "lang": "en", "q": "Exporter has no VGM yet. Can we estimate the weight for them?", "expect": [["SOP-EXP-01", "4"]]}
+{"id": "R14", "split": "test", "lang": "en", "q": "Our booking was rolled by the carrier. Who pays the port storage?", "expect": [["SOP-EXP-03", "6"], ["POL-01", "3"]]}
+{"id": "R15", "split": "test", "lang": "ms", "q": "Depot tiada kontena kosong, apa yang perlu kita buat?", "expect": [["SOP-EXP-03", "4"]]}
+{"id": "R16", "split": "test", "lang": "en", "q": "What is the daily storage charge for a rolled 40ft export box?", "expect": [["TAR-01", "4"]]}
+{"id": "R17", "split": "test", "lang": "en", "q": "Someone on Telegram who is not linked to any customer asks about a job. What can we tell them?", "expect": [["POL-02", "1"]]}
+{"id": "R18", "split": "test", "lang": "en", "q": "Customs queried our K2 because the description does not match the invoice. What should we do?", "expect": [["SOP-EXP-02", "3"]]}
+{"id": "R19", "split": "test", "lang": "en", "q": "What is on the office lunch menu this Friday?", "expect": "no_match"}
+{"id": "R20", "split": "test", "lang": "ms", "q": "Contoh kes kapal lambat sampai sebelum ini, macam mana kita uruskan?", "expect_case_cause": "vessel"}

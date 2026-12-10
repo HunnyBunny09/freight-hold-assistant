@@ -1,0 +1,447 @@
+{
+ "report": {
+  "keyword": {
+   "procedure_questions": 8,
+   "hit@1": 0.5,
+   "hit@3": 0.75,
+   "superseded_returned": 0,
+   "case_relevance@3": 1.0,
+   "no_match_correct": "1/1",
+   "seconds": 3.45
+  },
+  "semantic": {
+   "procedure_questions": 8,
+   "hit@1": 0.5,
+   "hit@3": 0.75,
+   "superseded_returned": 0,
+   "case_relevance@3": 1.0,
+   "no_match_correct": "1/1",
+   "seconds": 0.31
+  },
+  "hybrid": {
+   "procedure_questions": 8,
+   "hit@1": 0.5,
+   "hit@3": 0.88,
+   "superseded_returned": 0,
+   "case_relevance@3": 1.0,
+   "no_match_correct": "1/1",
+   "seconds": 0.33
+  }
+ },
+ "details": [
+  {
+   "mode": "keyword",
+   "id": "R11",
+   "lang": "ms",
+   "top3": [
+    "SOP-IMP-07 v3 \u00a72.1 (How to recognise it), p.1",
+    "SOP-IMP-07 v3 \u00a73.2 (Actions: document mismatch), p.2",
+    "SOP-IMP-07 v3 \u00a74.2 (Documents required from the customer), p.2"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.444,
+   "best_case": 0.476
+  },
+  {
+   "mode": "keyword",
+   "id": "R12",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-01 v3 \u00a77.1 (What to tell the customer), p.4",
+    "SOP-IMP-08 v3 \u00a75.2 (Documents required from the customer), p.3",
+    "SOP-IMP-08 v3 \u00a73.1 (Actions: vessel delay), p.2"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "best_procedure": 0.716,
+   "best_case": 0.706
+  },
+  {
+   "mode": "keyword",
+   "id": "R13",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-01 v3 \u00a74.3 (Actions: missing VGM), p.2",
+    "SOP-EXP-01 v3 \u00a74.1 (Actions: missing VGM), p.2",
+    "SOP-EXP-01 v3 \u00a77.1 (What to tell the customer), p.4"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.602,
+   "best_case": 0.608
+  },
+  {
+   "mode": "keyword",
+   "id": "R14",
+   "lang": "en",
+   "top3": [
+    "POL-01 v2 \u00a71.1 (Purpose), p.1",
+    "SOP-EXP-03 v3 \u00a73.3 (Actions: rolled cargo), p.2",
+    "SOP-EXP-03 v3 \u00a77.1 (What to tell the customer), p.4"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "best_procedure": 0.609,
+   "best_case": 0.697
+  },
+  {
+   "mode": "keyword",
+   "id": "R15",
+   "lang": "ms",
+   "top3": [
+    "SOP-EXP-03 v3 \u00a72.2 (How to recognise it), p.1",
+    "SOP-EXP-03 v3 \u00a74.1 (Actions: empty container shortage), p.2",
+    "SOP-EXP-03 v3 \u00a74.2 (Actions: empty container shortage), p.2"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "best_procedure": 0.508,
+   "best_case": 0.535
+  },
+  {
+   "mode": "keyword",
+   "id": "R16",
+   "lang": "en",
+   "top3": [
+    "TAR-01 v3 \u00a74.1 (Port storage for rolled export boxes), p.4",
+    "SOP-EXP-03 v3 \u00a78.1 (Escalation), p.4",
+    "SOP-EXP-03 v3 \u00a73.3 (Actions: rolled cargo), p.2"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.733,
+   "best_case": 0.537
+  },
+  {
+   "mode": "keyword",
+   "id": "R17",
+   "lang": "en",
+   "top3": [
+    "POL-02 v4 \u00a71.2 (Verify the sender), p.1",
+    "SOP-IMP-04 v3 \u00a76.1 (What to tell the customer), p.3",
+    "SOP-IMP-01 v3 \u00a72.1 (How to recognise it), p.1"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.593,
+   "best_case": 0.358
+  },
+  {
+   "mode": "keyword",
+   "id": "R18",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-02 v3 \u00a75.2 (Documents required from the customer), p.3",
+    "SOP-IMP-01 v3 \u00a74.4 (Documents required from the customer), p.2",
+    "SOP-IMP-03 v3 \u00a76.1 (What to tell the customer), p.3"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "best_procedure": 0.566,
+   "best_case": 0.648
+  },
+  {
+   "mode": "keyword",
+   "id": "R19",
+   "no_match_ok": true,
+   "best_procedure": 0.277,
+   "best_case": 0.16
+  },
+  {
+   "mode": "keyword",
+   "id": "R20",
+   "best_case": 0.465
+  },
+  {
+   "mode": "keyword",
+   "id": "R20",
+   "cases": [
+    "CC-2025-122",
+    "CC-2025-004",
+    "CC-2026-018"
+   ],
+   "relevant": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "mode": "semantic",
+   "id": "R11",
+   "lang": "ms",
+   "top3": [
+    "SOP-IMP-07 v3 \u00a72.1 (How to recognise it), p.1",
+    "SOP-IMP-09 v3 \u00a74.2 (Actions: haulier shortage), p.2",
+    "SOP-EXP-03 v3 \u00a74.2 (Actions: empty container shortage), p.2"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.444,
+   "best_case": 0.476
+  },
+  {
+   "mode": "semantic",
+   "id": "R12",
+   "lang": "en",
+   "top3": [
+    "SOP-IMP-08 v3 \u00a77.1 (What to tell the customer), p.4",
+    "SOP-IMP-08 v3 \u00a71.3 (Purpose and scope), p.1",
+    "SOP-IMP-08 v3 \u00a73.1 (Actions: vessel delay), p.2"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "best_procedure": 0.716,
+   "best_case": 0.706
+  },
+  {
+   "mode": "semantic",
+   "id": "R13",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-01 v3 \u00a74.3 (Actions: missing VGM), p.2",
+    "SOP-EXP-01 v3 \u00a74.1 (Actions: missing VGM), p.2",
+    "SOP-EXP-01 v3 \u00a76.1 (Charges and responsibility), p.3"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.602,
+   "best_case": 0.608
+  },
+  {
+   "mode": "semantic",
+   "id": "R14",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-03 v3 \u00a77.1 (What to tell the customer), p.4",
+    "TAR-01 v3 \u00a74.1 (Port storage for rolled export boxes), p.4",
+    "SOP-EXP-03 v3 \u00a72.1 (How to recognise it), p.1"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "best_procedure": 0.609,
+   "best_case": 0.697
+  },
+  {
+   "mode": "semantic",
+   "id": "R15",
+   "lang": "ms",
+   "top3": [
+    "SOP-EXP-03 v3 \u00a72.2 (How to recognise it), p.1",
+    "SOP-IMP-09 v3 \u00a72.2 (How to recognise it), p.1",
+    "SOP-IMP-09 v3 \u00a75.1 (Documents required from the customer), p.3"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "best_procedure": 0.508,
+   "best_case": 0.535
+  },
+  {
+   "mode": "semantic",
+   "id": "R16",
+   "lang": "en",
+   "top3": [
+    "TAR-01 v3 \u00a74.1 (Port storage for rolled export boxes), p.4",
+    "SOP-EXP-03 v3 \u00a73.3 (Actions: rolled cargo), p.2",
+    "SOP-EXP-03 v3 \u00a76.1 (Charges and responsibility), p.3"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.733,
+   "best_case": 0.537
+  },
+  {
+   "mode": "semantic",
+   "id": "R17",
+   "lang": "en",
+   "top3": [
+    "POL-02 v4 \u00a73.4 (What staff must not say), p.2",
+    "POL-02 v4 \u00a73.2 (What staff must not say), p.2",
+    "POL-02 v4 \u00a71.2 (Verify the sender), p.1"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "best_procedure": 0.593,
+   "best_case": 0.358
+  },
+  {
+   "mode": "semantic",
+   "id": "R18",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-02 v3 \u00a73.2 (Actions: K2 query), p.2",
+    "SOP-EXP-02 v3 \u00a75.2 (Documents required from the customer), p.3",
+    "SOP-EXP-02 v3 \u00a73.3 (Actions: K2 query), p.2"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.566,
+   "best_case": 0.648
+  },
+  {
+   "mode": "semantic",
+   "id": "R19",
+   "no_match_ok": true,
+   "best_procedure": 0.277,
+   "best_case": 0.16
+  },
+  {
+   "mode": "semantic",
+   "id": "R20",
+   "best_case": 0.465
+  },
+  {
+   "mode": "semantic",
+   "id": "R20",
+   "cases": [
+    "CC-2025-017",
+    "CC-2025-011",
+    "CC-2026-018"
+   ],
+   "relevant": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "id": "R11",
+   "lang": "ms",
+   "top3": [
+    "SOP-IMP-07 v3 \u00a72.1 (How to recognise it), p.1",
+    "SOP-IMP-07 v3 \u00a72.2 (How to recognise it), p.1",
+    "SOP-IMP-07 v3 \u00a74.1 (Documents required from the customer), p.2"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.444,
+   "best_case": 0.476
+  },
+  {
+   "mode": "hybrid",
+   "id": "R12",
+   "lang": "en",
+   "top3": [
+    "SOP-IMP-08 v3 \u00a77.1 (What to tell the customer), p.4",
+    "SOP-IMP-08 v3 \u00a73.1 (Actions: vessel delay), p.2",
+    "SOP-IMP-08 v3 \u00a75.2 (Documents required from the customer), p.3"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "best_procedure": 0.716,
+   "best_case": 0.706
+  },
+  {
+   "mode": "hybrid",
+   "id": "R13",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-01 v3 \u00a74.3 (Actions: missing VGM), p.2",
+    "SOP-EXP-01 v3 \u00a74.1 (Actions: missing VGM), p.2",
+    "SOP-EXP-01 v3 \u00a76.1 (Charges and responsibility), p.3"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.602,
+   "best_case": 0.608
+  },
+  {
+   "mode": "hybrid",
+   "id": "R14",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-03 v3 \u00a77.1 (What to tell the customer), p.4",
+    "SOP-EXP-03 v3 \u00a73.3 (Actions: rolled cargo), p.2",
+    "SOP-EXP-03 v3 \u00a72.1 (How to recognise it), p.1"
+   ],
+   "hit1": false,
+   "hit3": false,
+   "best_procedure": 0.609,
+   "best_case": 0.697
+  },
+  {
+   "mode": "hybrid",
+   "id": "R15",
+   "lang": "ms",
+   "top3": [
+    "SOP-EXP-03 v3 \u00a72.2 (How to recognise it), p.1",
+    "SOP-EXP-03 v3 \u00a74.1 (Actions: empty container shortage), p.2",
+    "SOP-EXP-03 v3 \u00a74.2 (Actions: empty container shortage), p.2"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "best_procedure": 0.508,
+   "best_case": 0.535
+  },
+  {
+   "mode": "hybrid",
+   "id": "R16",
+   "lang": "en",
+   "top3": [
+    "TAR-01 v3 \u00a74.1 (Port storage for rolled export boxes), p.4",
+    "SOP-EXP-03 v3 \u00a73.3 (Actions: rolled cargo), p.2",
+    "SOP-EXP-03 v3 \u00a76.1 (Charges and responsibility), p.3"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.733,
+   "best_case": 0.537
+  },
+  {
+   "mode": "hybrid",
+   "id": "R17",
+   "lang": "en",
+   "top3": [
+    "POL-02 v4 \u00a71.2 (Verify the sender), p.1",
+    "POL-02 v4 \u00a71.1 (Verify the sender), p.1",
+    "POL-02 v4 \u00a75.1 (Messages that need a person), p.3"
+   ],
+   "hit1": true,
+   "hit3": true,
+   "best_procedure": 0.593,
+   "best_case": 0.358
+  },
+  {
+   "mode": "hybrid",
+   "id": "R18",
+   "lang": "en",
+   "top3": [
+    "SOP-EXP-02 v3 \u00a75.2 (Documents required from the customer), p.3",
+    "SOP-EXP-02 v3 \u00a73.2 (Actions: K2 query), p.2",
+    "SOP-EXP-02 v3 \u00a73.3 (Actions: K2 query), p.2"
+   ],
+   "hit1": false,
+   "hit3": true,
+   "best_procedure": 0.566,
+   "best_case": 0.648
+  },
+  {
+   "mode": "hybrid",
+   "id": "R19",
+   "no_match_ok": true,
+   "best_procedure": 0.277,
+   "best_case": 0.16
+  },
+  {
+   "mode": "hybrid",
+   "id": "R20",
+   "best_case": 0.465
+  },
+  {
+   "mode": "hybrid",
+   "id": "R20",
+   "cases": [
+    "CC-2026-018",
+    "CC-2025-122",
+    "CC-2025-060"
+   ],
+   "relevant": [
+    true,
+    true,
+    true
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+# --- secrets ---
+.env
+*.key
+*.pem
+
+# --- project data and anything built from it (never publish) ---
+data/
+vault/
+index/
+exports/
+company_files/
+*.eml
+*.pdf
+*.xlsx
+*.xls
+*.csv
+!eval/*.csv
+*.txt
+!backend/requirements.txt
+*.db
+*.sqlite
+*.tar
+logs/raw/
+
+# --- python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# --- node / nuxt ---
+node_modules/
+.nuxt/
+.output/
+dist/
+
+# --- os / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- added at publication check ---
+logs/llm/
+docs/_frontend_backup_tmp/
+*.db-journal
+*.db-wal
+*.db-shm
+.pytest_cache/
+node_modules/
+.nuxt/
+.output/
